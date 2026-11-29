@@ -2,8 +2,7 @@
 
 Chat with your PDFs. Every answer is grounded in your documents and cited by page.
 
-**Live demo:** _add your Streamlit Community Cloud link_
-
+**Live demo:** https://vividmind.streamlit.app/
 ## Features
 - **Hybrid retrieval:** BM25 keyword search + vector search, merged with Reciprocal Rank Fusion
 - **Page-level citations** with match scores and retrieval latency on every answer
