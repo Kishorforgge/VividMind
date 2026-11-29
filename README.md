@@ -44,8 +44,6 @@ Write your own questions in `eval/questions.json` (see the file for the format).
 
 _Test set: N questions over a ___-page document._
 
-## Screenshots
-_Add 2-3 screenshots or a short GIF here._
 
 ## Limitations
 - Scanned PDFs (images only) are not supported; there is no OCR
